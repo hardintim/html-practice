@@ -1,9 +1,11 @@
 {
 	"folders": [
 		{
+			"name": "HTML tutorial",
 			"path": "."
 		},
 		{
+			"name": "HTML Practise Assets",
 			"path": "../../Downloads/HTML Practise Assets"
 		}
 	],
